@@ -4,7 +4,7 @@ class Solution:
         for num in nums:
             up.append(num)
         n = len(nums)
-        for k in range(1,k+1):
+        for k in range(k):
             for i in range(n):
                 if i > 0 and nums[i] > nums[i-1]:
                     up[i] += 1
