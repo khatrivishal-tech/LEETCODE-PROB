@@ -10,5 +10,7 @@ class Solution:
                     up[i] += 1
                 if i < n-1 and nums[i] <= nums[i+1]:
                     up[i] -= 1
-            nums = up.copy()
+            #nums = up.copy()
+            for i in range(n):
+                nums[i] = up[i]
         return nums   
