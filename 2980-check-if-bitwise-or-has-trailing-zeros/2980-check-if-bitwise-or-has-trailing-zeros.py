@@ -4,7 +4,6 @@ class Solution:
         for i in nums:
             if i % 2 == 0:
                 evencnt += 1
-        if evencnt >= 2:
-            return True
-        else:
-            return False
+            if evencnt >= 2:
+                return True
+        return False
